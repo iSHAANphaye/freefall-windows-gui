@@ -1,0 +1,9 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "overlay-capability",
+  "description": "Read-only event listener permissions for the transparent click-through overlay",
+  "windows": ["overlay"],
+  "permissions": [
+    "core:event:allow-listen"
+  ]
+}

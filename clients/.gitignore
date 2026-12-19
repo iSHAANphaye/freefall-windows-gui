@@ -1,0 +1,5 @@
+target/
+windows-gui/node_modules/
+windows-gui/dist/
+windows-gui/src-tauri/gen/
+
